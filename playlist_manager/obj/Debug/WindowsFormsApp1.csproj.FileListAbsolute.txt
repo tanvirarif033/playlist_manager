@@ -1,0 +1,44 @@
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\PlaylistManager.MainForm.resources
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\taglib-sharp.dll
+C:\Users\User\Downloads\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\User\Downloads\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\taglib-sharp.dll
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\bin\Debug\Newtonsoft.Json.xml
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\PlaylistManager.MainForm.resources
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\arifc\Downloads\20220104040_Assignment1\20220104040_Assignment1\obj\Debug\WindowsFormsApp1.pdb
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\WindowsFormsApp1.exe.config
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\WindowsFormsApp1.exe
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\WindowsFormsApp1.pdb
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\Newtonsoft.Json.dll
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\taglib-sharp.dll
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\bin\Debug\Newtonsoft.Json.xml
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.exe.config
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\PlaylistManager.MainForm.resources
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.exe
+E:\download\3.2\20220104033_Assignment1 (1)\20220104033_Assignment1\obj\Debug\WindowsFormsApp1.pdb

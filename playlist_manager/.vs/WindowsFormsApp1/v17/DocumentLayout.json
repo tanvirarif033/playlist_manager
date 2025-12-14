@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|e:\\download\\3.2\\20220104033_assignment1 (1)\\20220104033_assignment1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F0CCE815-C481-4520-BA4A-951513FB1F91}|WindowsFormsApp1.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Playlist.cs",
+              "RelativeDocumentMoniker": "Playlist.cs",
+              "ToolTip": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Playlist.cs",
+              "RelativeToolTip": "Playlist.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:47:25.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Song.cs",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Song.cs",
+              "RelativeDocumentMoniker": "Song.cs",
+              "ToolTip": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Song.cs",
+              "RelativeToolTip": "Song.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:47:10.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:44:47.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:44:02.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwBcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:43:08.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "E:\\download\\3.2\\20220104033_Assignment1 (1)\\20220104033_Assignment1\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WindowsFormsApp1\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:42:11.525Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1004,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
